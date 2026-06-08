@@ -1,0 +1,10 @@
+{
+  "name": "Rai AI",
+  "description": "An AI assistant for Roblox Studio development, scripting, and more. Helps with Lua programming, game design, and creating assets.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
